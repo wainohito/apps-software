@@ -52,7 +52,7 @@
 /* NBSettings/NBAuthorizationPanel.m:207 */
 "Allow" = "許可";
 
-/* NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277, SWController.m:464, SWController.m:557, SWController.m:598, SWController.m:2106 */
+/* NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277, SWController.m:464, SWController.m:562, SWController.m:603, SWController.m:2111 */
 "Cancel" = "キャンセル";
 
 /* NBSettings/NBAuthorizationPanel.m:231 */
@@ -91,7 +91,7 @@
 /* SWCatalog.m:23 */
 "User" = "ユーザ";
 
-/* SWCatalog.m:80, SWController.m:1759 */
+/* SWCatalog.m:80, SWController.m:1764 */
 "Games" = "ゲーム";
 
 /* SWCatalog.m:80 */
@@ -148,7 +148,7 @@
 /* SWController.m:285 */
 "Keep Installing" = "インストールを続ける";
 
-/* SWController.m:285, SWController.m:1213 */
+/* SWController.m:285, SWController.m:1218 */
 "Quit" = "終了";
 
 /* SWController.m:441 */
@@ -167,459 +167,471 @@
 "Replace" = "置き換え";
 
 /* SWController.m:484 */
-"Updating %@ for you…" = "%@ をアップデートしています...";
+"Updating %@ %@…" = "%2$@の %1$@ をアップデートしています...";
 
 /* SWController.m:485 */
-"Installing %@ for you…" = "%@ をインストールしています...";
+"Installing %@ %@…" = "%2$@の %1$@ をインストールしています...";
 
-/* SWController.m:536, SWController.m:573, SWController.m:603, SWController.m:1166, SWController.m:1290, SWController.m:2493, SWController.m:2532 */
+/* SWController.m:488 */
+"for this computer" = "このコンピュータ用";
+
+/* SWController.m:490 */
+"for the network" = "ネットワーク用";
+
+/* SWController.m:491 */
+"for you" = "自分用";
+
+/* SWController.m:541, SWController.m:578, SWController.m:608, SWController.m:1171, SWController.m:1295, SWController.m:2498, SWController.m:2537 */
 "Software" = "ソフトウェア";
 
-/* SWController.m:537 */
+/* SWController.m:542 */
 "%@ comes with NextBSD and can't be removed." = "%@ は NextBSD に付属しているため削除できません。";
 
-/* SWController.m:554, SWController.m:595 */
+/* SWController.m:559, SWController.m:600 */
 "Remove %@?" = "%@ を削除しますか?";
 
-/* SWController.m:555 */
+/* SWController.m:560 */
 "%@ is removed from %@ for everyone on this computer. Their documents and preferences stay." = "%1$@ を %2$@ から削除し、このコンピュータの全員が使えなくなります。各ユーザの書類と環境設定は残ります。";
 
-/* SWController.m:557 */
+/* SWController.m:562 */
 "Remove" = "削除";
 
-/* SWController.m:564 */
+/* SWController.m:569 */
 "remove %@" = "%@ の削除";
 
-/* SWController.m:573 */
+/* SWController.m:578 */
 "%@ couldn't be removed: %@" = "%1$@ を削除できませんでした: %2$@";
 
-/* SWController.m:580 */
+/* SWController.m:585 */
 "%@ was removed." = "%@ を削除しました。";
 
-/* SWController.m:596 */
+/* SWController.m:601 */
 "%@ is moved to the Trash. Your documents and its preferences stay." = "%@ をごみ箱に移動します。書類と環境設定は残ります。";
 
-/* SWController.m:598 */
+/* SWController.m:603 */
 "Move to Trash" = "ごみ箱に入れる";
 
-/* SWController.m:603 */
+/* SWController.m:608 */
 "%@ couldn't be removed. %@" = "%1$@ を削除できませんでした。%2$@";
 
-/* SWController.m:608 */
+/* SWController.m:613 */
 "%@ was moved to the Trash." = "%@ をごみ箱に移動しました。";
 
-/* SWController.m:673 */
+/* SWController.m:678 */
 "Software Preferences" = "ソフトウェア環境設定";
 
-/* SWController.m:680 */
+/* SWController.m:685 */
 "Install new apps for" = "新しいアプリのインストール先";
 
-/* SWController.m:696 */
+/* SWController.m:701 */
 "just you" = "自分だけ";
 
-/* SWController.m:697 */
+/* SWController.m:702 */
 "every user of this computer" = "このコンピュータの全ユーザ";
 
-/* SWController.m:698 */
+/* SWController.m:703 */
 "every computer that shares it" = "共有しているすべてのコンピュータ";
 
-/* SWController.m:703 */
+/* SWController.m:708 */
 "\nNeeds an administrator" = "\n管理者が必要";
 
-/* SWController.m:717 */
+/* SWController.m:722 */
 "You can still choose a different place on each app's Install pop-up. This computer and Network ask an administrator to approve each install and removal. Network is offered when this computer is joined to a server." = "アプリごとに「インストール」ポップアップで別の場所も選べます。「このコンピュータ」と「ネットワーク」では、インストールと削除のたびに管理者の承認が必要です。「ネットワーク」は、このコンピュータがサーバに参加しているときに選べます。";
 
-/* SWController.m:782 */
+/* SWController.m:787 */
 "install %@ for %@" = "%2$@ への %1$@ のインストール";
 
-/* SWController.m:789 */
+/* SWController.m:794 */
 "Not installed: installing for %@ needs an administrator's approval." = "インストールされていません: %@ へのインストールには管理者の承認が必要です。";
 
-/* SWController.m:803 */
+/* SWController.m:808 */
 "Built, but it couldn't be copied into %@: %@" = "ビルドしましたが、%1$@ にコピーできませんでした: %2$@";
 
-/* SWController.m:824 */
+/* SWController.m:829 */
 "%@ is installed. %@" = "%1$@ をインストールしました。%2$@";
 
-/* SWController.m:851, SWController.m:2369 */
+/* SWController.m:856, SWController.m:2374 */
 "Checking for updates…" = "アップデートを確認中...";
 
-/* SWController.m:861, SWController.m:2372 */
+/* SWController.m:866, SWController.m:2377 */
 "Your apps are up to date." = "アプリはすべて最新です。";
 
-/* SWController.m:863 */
+/* SWController.m:868 */
 "An update is available." = "アップデートが 1 件あります。";
 
-/* SWController.m:864 */
+/* SWController.m:869 */
 "%lu updates are available." = "アップデートが %lu 件あります。";
 
-/* SWController.m:926 */
+/* SWController.m:931 */
 "No catalog app yet" = "カタログのアプリはまだありません";
 
-/* SWController.m:938 */
+/* SWController.m:943 */
 "%@  (updating…)" = "%@  (アップデート中...)";
 
-/* SWController.m:958 */
+/* SWController.m:963 */
 "built %@" = "%@ にビルド";
 
-/* SWController.m:1167, SWController.m:1179 */
+/* SWController.m:1172, SWController.m:1184 */
 "Edit" = "編集";
 
-/* SWController.m:1168, SWController.m:1187, SWController.m:1225 */
+/* SWController.m:1173, SWController.m:1192, SWController.m:1230 */
 "Store" = "ストア";
 
-/* SWController.m:1169, SWController.m:1203 */
+/* SWController.m:1174, SWController.m:1208 */
 "Window" = "ウインドウ";
 
-/* SWController.m:1172 */
+/* SWController.m:1177 */
 "About Software" = "ソフトウェアについて";
 
-/* SWController.m:1175 */
+/* SWController.m:1180 */
 "Preferences…" = "環境設定...";
 
-/* SWController.m:1180 */
+/* SWController.m:1185 */
 "Cut" = "カット";
 
-/* SWController.m:1181 */
+/* SWController.m:1186 */
 "Copy" = "コピー";
 
-/* SWController.m:1182 */
+/* SWController.m:1187 */
 "Paste" = "ペースト";
 
-/* SWController.m:1183 */
+/* SWController.m:1188 */
 "Select All" = "すべてを選択";
 
-/* SWController.m:1188, SWController.m:1226 */
+/* SWController.m:1193, SWController.m:1231 */
 "Featured" = "おすすめ";
 
-/* SWController.m:1190, SWController.m:1230, SWController.m:1785 */
+/* SWController.m:1195, SWController.m:1235, SWController.m:1790 */
 "Categories" = "カテゴリ";
 
-/* SWController.m:1192, SWController.m:1247, SWController.m:2257, SWController.m:2386 */
+/* SWController.m:1197, SWController.m:1252, SWController.m:2262, SWController.m:2391 */
 "Installed" = "インストール済み";
 
-/* SWController.m:1194, SWController.m:1249, SWController.m:2353 */
+/* SWController.m:1199, SWController.m:1254, SWController.m:2358 */
 "Updates" = "アップデート";
 
-/* SWController.m:1196, SWController.m:1307 */
+/* SWController.m:1201, SWController.m:1312 */
 "Back" = "戻る";
 
-/* SWController.m:1197, SWController.m:1310 */
+/* SWController.m:1202, SWController.m:1315 */
 "Forward" = "進む";
 
-/* SWController.m:1199 */
+/* SWController.m:1204 */
 "Search" = "検索";
 
-/* SWController.m:1204 */
+/* SWController.m:1209 */
 "Minimize" = "最小化";
 
-/* SWController.m:1207 */
+/* SWController.m:1212 */
 "Close" = "閉じる";
 
-/* SWController.m:1212 */
+/* SWController.m:1217 */
 "Hide" = "隠す";
 
-/* SWController.m:1228, SWController.m:1816 */
+/* SWController.m:1233, SWController.m:1821 */
 "All Apps" = "すべてのアプリ";
 
-/* SWController.m:1245 */
+/* SWController.m:1250 */
 "This Computer" = "このコンピュータ";
 
-/* SWController.m:1251, SWController.m:2025 */
+/* SWController.m:1256, SWController.m:2030 */
 "Catalog" = "カタログ";
 
-/* SWController.m:1253, SWController.m:2427 */
+/* SWController.m:1258, SWController.m:2432 */
 "Libraries" = "ライブラリ";
 
-/* SWController.m:1342 */
+/* SWController.m:1347 */
 "Search apps" = "アプリを検索";
 
-/* SWController.m:1508 */
+/* SWController.m:1513 */
 "%lu categories" = "%lu カテゴリ";
 
-/* SWController.m:1514 */
+/* SWController.m:1519 */
 "%lu installed" = "%lu 個インストール済み";
 
-/* SWController.m:1525 */
+/* SWController.m:1530 */
 "%lu libraries" = "%lu 個のライブラリ";
 
-/* SWController.m:1531 */
+/* SWController.m:1536 */
 "%lu apps in the catalog" = "カタログに %lu 個のアプリ";
 
-/* SWController.m:1593 */
+/* SWController.m:1598 */
 "✓ Installed" = "✓ インストール済み";
 
-/* SWController.m:1623 */
+/* SWController.m:1628 */
 "%lu apps" = "%lu 個のアプリ";
 
-/* SWController.m:1714 */
+/* SWController.m:1719 */
 "Featured · %@" = "おすすめ · %@";
 
-/* SWController.m:1727 */
+/* SWController.m:1732 */
 "See Details" = "詳細を見る";
 
-/* SWController.m:1741 */
+/* SWController.m:1746 */
 "Show %@" = "%@ を表示";
 
-/* SWController.m:1753 */
+/* SWController.m:1758 */
 "New & Noteworthy" = "新着・注目";
 
-/* SWController.m:1753 */
+/* SWController.m:1758 */
 "See All Apps" = "すべてのアプリを見る";
 
-/* SWController.m:1759 */
+/* SWController.m:1764 */
 "See All Games" = "すべてのゲームを見る";
 
-/* SWController.m:1765, SWController.m:1790 */
+/* SWController.m:1770, SWController.m:1795 */
 "Browse by Category" = "カテゴリから探す";
 
-/* SWController.m:1788 */
+/* SWController.m:1793 */
 "Each app's category, from the catalog" = "カタログによる各アプリのカテゴリ";
 
-/* SWController.m:1812 */
+/* SWController.m:1817 */
 "Results for “%@”" = "「%@」の検索結果";
 
-/* SWController.m:1830, SWController.m:2286, SWController.m:2383 */
+/* SWController.m:1835, SWController.m:2291, SWController.m:2388 */
 "Name" = "名前";
 
-/* SWController.m:1832 */
+/* SWController.m:1837 */
 "Category" = "カテゴリ";
 
-/* SWController.m:1834, SWController.m:2016, SWController.m:2439 */
+/* SWController.m:1839, SWController.m:2021, SWController.m:2444 */
 "Source" = "ソース";
 
-/* SWController.m:1935 */
+/* SWController.m:1940 */
 "%@ · %lu apps\nSelect an app to see its details." = "%1$@ · %2$lu 個のアプリ\nアプリを選ぶと詳細が表示されます。";
 
-/* SWController.m:1940 */
+/* SWController.m:1945 */
 "No apps match “%@”.\nTry a shorter word, or a category like “games”." = "「%@」に一致するアプリはありません。\n短い語か、「games」などのカテゴリで試してください。";
 
-/* SWController.m:1999 */
+/* SWController.m:2004 */
 "%@ · Application" = "%@ · アプリケーション";
 
-/* SWController.m:2019 */
+/* SWController.m:2024 */
 "Based on" = "ベース";
 
-/* SWController.m:2022 */
+/* SWController.m:2027 */
 "Also at" = "ほかの入手先";
 
-/* SWController.m:2028, SWController.m:2033, SWController.m:2289 */
+/* SWController.m:2033, SWController.m:2038, SWController.m:2294 */
 "Version" = "バージョン";
 
-/* SWController.m:2029 */
+/* SWController.m:2034 */
 "%@ installed; installing builds the latest source" = "%@ をインストール済み。インストールすると最新のソースからビルドします";
 
-/* SWController.m:2034 */
+/* SWController.m:2039 */
 "Built from the latest source when installed" = "インストール時に最新のソースからビルド";
 
-/* SWController.m:2036, SWController.m:2291 */
+/* SWController.m:2041, SWController.m:2296 */
 "Location" = "場所";
 
-/* SWController.m:2051 */
+/* SWController.m:2056 */
 "Requires" = "必要なもの";
 
-/* SWController.m:2052 */
+/* SWController.m:2057 */
 "%@ (built and installed with it)" = "%@ (一緒にビルドしてインストール)";
 
-/* SWController.m:2056 */
+/* SWController.m:2061 */
 "Builds with" = "ビルド方法";
 
-/* SWController.m:2057 */
+/* SWController.m:2062 */
 "gmake %@" = "gmake %@";
 
-/* SWController.m:2061 */
+/* SWController.m:2066 */
 "Icon" = "アイコン";
 
-/* SWController.m:2062 */
+/* SWController.m:2067 */
 "From the repository: %@" = "リポジトリから: %@";
 
-/* SWController.m:2101, SWController.m:2203 */
+/* SWController.m:2106, SWController.m:2208 */
 "Show Log" = "ログを表示";
 
-/* SWController.m:2117, SWController.m:2304 */
+/* SWController.m:2122, SWController.m:2309 */
 "Open" = "開く";
 
-/* SWController.m:2137, SWController.m:2315 */
+/* SWController.m:2142, SWController.m:2320 */
 "Remove…" = "削除...";
 
-/* SWController.m:2150 */
+/* SWController.m:2155 */
 "Install" = "インストール";
 
-/* SWController.m:2156 */
+/* SWController.m:2161 */
 "Install for:" = "インストール先:";
 
-/* SWController.m:2183 */
+/* SWController.m:2188 */
 "For everyone: an administrator approves it." = "全員用: 管理者の承認が必要です。";
 
-/* SWController.m:2260 */
+/* SWController.m:2265 */
 "%lu catalog apps in your, this computer's and the network's Applications folders" = "自分、このコンピュータ、ネットワークの Applications フォルダにあるカタログのアプリ %lu 個";
 
-/* SWController.m:2263 */
+/* SWController.m:2268 */
 "%lu catalog apps in your and this computer's Applications folders" = "自分とこのコンピュータの Applications フォルダにあるカタログのアプリ %lu 個";
 
-/* SWController.m:2272 */
+/* SWController.m:2277 */
 "Nothing from the catalog is installed yet." = "カタログからはまだ何もインストールされていません。";
 
-/* SWController.m:2279 */
+/* SWController.m:2284 */
 "Browse Featured" = "おすすめを見る";
 
-/* SWController.m:2310 */
+/* SWController.m:2315 */
 "Show in Store" = "ストアで表示";
 
-/* SWController.m:2345 */
+/* SWController.m:2350 */
 "Checking your apps' sources…" = "アプリのソースを確認中...";
 
-/* SWController.m:2347 */
+/* SWController.m:2352 */
 "Not checked yet" = "未確認";
 
-/* SWController.m:2349 */
+/* SWController.m:2354 */
 "Checked at %@" = "%@ に確認";
 
-/* SWController.m:2358 */
+/* SWController.m:2363 */
 "1 app couldn't be checked." = "1 個のアプリを確認できませんでした。";
 
-/* SWController.m:2359 */
+/* SWController.m:2364 */
 "%lu apps couldn't be checked." = "%lu 個のアプリを確認できませんでした。";
 
-/* SWController.m:2362 */
+/* SWController.m:2367 */
 "Check Now" = "今すぐ確認";
 
-/* SWController.m:2371 */
+/* SWController.m:2376 */
 "Updates haven't been checked yet." = "アップデートはまだ確認していません。";
 
-/* SWController.m:2389 */
+/* SWController.m:2394 */
 "Available" = "利用可能";
 
-/* SWController.m:2403 */
+/* SWController.m:2408 */
 "Update" = "アップデート";
 
-/* SWController.m:2409 */
+/* SWController.m:2414 */
 "Update All" = "すべて更新";
 
-/* SWController.m:2415 */
+/* SWController.m:2420 */
 "Updating builds the app again from its newest source. %@" = "アップデートすると、最新のソースからアプリをビルドし直します。%@";
 
-/* SWController.m:2428 */
+/* SWController.m:2433 */
 "Built and installed with the apps that need them, in the same place" = "必要とするアプリと一緒に、同じ場所にビルド・インストールされます";
 
-/* SWController.m:2434 */
+/* SWController.m:2439 */
 "Library" = "ライブラリ";
 
-/* SWController.m:2436 */
+/* SWController.m:2441 */
 "Description" = "説明";
 
-/* SWController.m:2441 */
+/* SWController.m:2446 */
 "Used by" = "使用しているアプリ";
 
-/* SWController.m:2494 */
+/* SWController.m:2499 */
 "Couldn't find %@'s program in %@." = "%2$@ に %1$@ のプログラムが見つかりませんでした。";
 
-/* SWController.m:2533 */
+/* SWController.m:2538 */
 "Couldn't open %@: %@" = "%1$@ を開けませんでした: %2$@";
 
-/* SWController.m:2572 */
+/* SWController.m:2577 */
 "Install Log — %@" = "インストールログ — %@";
 
-/* SWInstaller.m:184 */
+/* SWInstaller.m:185 */
 "Installed in %@." = "%@ にインストールしました。";
 
-/* SWInstaller.m:220 */
+/* SWInstaller.m:221 */
 "Preparing to build %@…" = "%@ のビルドを準備中...";
 
-/* SWInstaller.m:330 */
+/* SWInstaller.m:331 */
 "Waiting for another install to finish.\n" = "ほかのインストールが終わるのを待っています。\n";
 
-/* SWInstaller.m:331 */
+/* SWInstaller.m:332 */
 "Waiting for another install to finish…" = "ほかのインストールが終わるのを待っています...";
 
-/* SWInstaller.m:345, SWInstaller.m:1203 */
+/* SWInstaller.m:346, SWInstaller.m:1249 */
 "Cancelled." = "中止しました。";
 
-/* SWInstaller.m:387 */
+/* SWInstaller.m:388 */
 "Intel and AMD" = "Intel および AMD";
 
-/* SWInstaller.m:517 */
+/* SWInstaller.m:518 */
 "Getting what's needed to build for %@ computers (once for each NextBSD update)…" = "%@ のコンピュータ向けのビルドに必要なものを取得中 (NextBSD のアップデートごとに 1 回)...";
 
-/* SWInstaller.m:574 */
+/* SWInstaller.m:575 */
 "\nCouldn't get NextBSD's packages for %@ computers to build against.\n" = "\nビルドに使う %@ のコンピュータ向け NextBSD パッケージを取得できませんでした。\n";
 
-/* SWInstaller.m:582 */
+/* SWInstaller.m:583 */
 "Building %@ for %@ computers too…" = "%1$@ を %2$@ のコンピュータ向けにもビルド中...";
 
-/* SWInstaller.m:600 */
+/* SWInstaller.m:601 */
 " It runs on %@ and %@ computers." = "%1$@ と %2$@ のコンピュータで動きます。";
 
-/* SWInstaller.m:605 */
+/* SWInstaller.m:606 */
 " It runs on %@ computers only: it couldn't be built for %@ ones (the log says why)." = "%1$@ のコンピュータでのみ動きます: %2$@ 向けにはビルドできませんでした (理由はログにあります)。";
 
-/* SWInstaller.m:630 */
+/* SWInstaller.m:649 */
 "Building %@, which %@ needs…" = "%2$@ に必要な %1$@ をビルド中...";
 
-/* SWInstaller.m:643 */
+/* SWInstaller.m:662 */
 "Couldn't download %@, which %@ needs." = "%2$@ に必要な %1$@ をダウンロードできませんでした。";
 
-/* SWInstaller.m:661 */
+/* SWInstaller.m:680 */
 "Couldn't build %@, which %@ needs. The log has the details." = "%2$@ に必要な %1$@ をビルドできませんでした。詳しくはログを見てください。";
 
-/* SWInstaller.m:675 */
+/* SWInstaller.m:694 */
 "%@'s configure script failed. The log has the details." = "%@ の configure スクリプトが失敗しました。詳しくはログを見てください。";
 
-/* SWInstaller.m:680 */
+/* SWInstaller.m:699 */
 "Building %@…" = "%@ をビルド中...";
 
-/* SWInstaller.m:686 */
+/* SWInstaller.m:705 */
 "%@ didn't build. The log has the details." = "%@ をビルドできませんでした。詳しくはログを見てください。";
 
-/* SWInstaller.m:692, SWInstaller.m:728 */
+/* SWInstaller.m:711, SWInstaller.m:747 */
 "Installing %@…" = "%@ をインストール中...";
 
-/* SWInstaller.m:698 */
+/* SWInstaller.m:717 */
 "%@ built, but didn't install. The log has the details." = "%@ はビルドできましたが、インストールできませんでした。詳しくはログを見てください。";
 
-/* SWInstaller.m:724, SWInstaller.m:824 */
+/* SWInstaller.m:743, SWInstaller.m:851 */
 "%@ built, but installed no %@.app. The log says where it went." = "%1$@ はビルドできましたが、%2$@.app がインストールされませんでした。行き先はログにあります。";
 
-/* SWInstaller.m:736 */
+/* SWInstaller.m:755 */
 "%@ built, but couldn't be put in your Applications folder. The log has the details." = "%@ はビルドできましたが、Applications フォルダに入れられませんでした。詳しくはログを見てください。";
 
-/* SWInstaller.m:756 */
+/* SWInstaller.m:775 */
 "Won't install into %@: it isn't a home folder Software may write to." = "%@ にはインストールしません: 書き込んでよいホームフォルダではありません。";
 
-/* SWInstaller.m:769 */
+/* SWInstaller.m:788 */
 "Couldn't make a folder to build in." = "ビルド用のフォルダを作成できませんでした。";
 
-/* SWInstaller.m:776 */
+/* SWInstaller.m:795 */
 "Building %@ (%@) in %@\n" = "%1$@ (%2$@) を %3$@ でビルド\n";
 
-/* SWInstaller.m:787 */
+/* SWInstaller.m:806 */
 "Couldn't make a folder to install into." = "インストール先のフォルダを作成できませんでした。";
 
-/* SWInstaller.m:791 */
+/* SWInstaller.m:810 */
 "Downloading %@…" = "%@ をダウンロード中...";
 
-/* SWInstaller.m:797 */
+/* SWInstaller.m:816 */
 "Couldn't download %@ from %@." = "%2$@ から %1$@ をダウンロードできませんでした。";
 
-/* SWInstaller.m:832 */
+/* SWInstaller.m:831 */
+" It runs on %@ computers: it's built for this kind only." = "%@ のコンピュータで動きます: この種類向けにだけビルドしています。";
+
+/* SWInstaller.m:859 */
 "Built. Installing it for %@ needs an administrator.%@" = "ビルドしました。%1$@ へのインストールには管理者が必要です。%2$@";
 
-/* SWInstaller.m:847 */
+/* SWInstaller.m:874 */
 "%@ installed, but there's no %@.app in ~/Applications. The log says where it went." = "%1$@ はインストールされましたが、~/Applications に %2$@.app がありません。行き先はログにあります。";
 
-/* SWInstaller.m:853 */
+/* SWInstaller.m:880 */
 "Installed in %@.%@" = "%1$@ にインストールしました。%2$@";
 
-/* SWInstaller.m:999 */
+/* SWInstaller.m:1026 */
 "Couldn't run it: %@\n" = "実行できませんでした: %@\n";
 
-/* SWInstaller.m:1057 */
+/* SWInstaller.m:1084 */
 "(exit status %d)\n" = "(終了ステータス %d)\n";
 
-/* SWInstaller.m:1107 */
+/* SWInstaller.m:1134 */
 "Commit %@\n" = "コミット %@\n";
 
-/* SWInstaller.m:1207 */
+/* SWInstaller.m:1253 */
 "The build folder is kept at %@.\n" = "ビルドフォルダは %@ に残してあります。\n";
 
 /* SWUpdates.m:199 */

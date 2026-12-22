@@ -828,9 +828,9 @@ SWSysrootPackages (void)
     return NO;
   if (passCPU != nil && [self thisArchitectureOnly])
     {
-      ASSIGN (universalNote, ([NSString stringWithFormat:@" It runs on %@ "
+      ASSIGN (universalNote, ([NSString stringWithFormat:NSLocalizedString(@" It runs on %@ "
                                         @"computers: it's built for this "
-                                        @"kind only.",
+                                        @"kind only.", nil),
                                         SWCPUWords (SWThisCPU ())]));
       [self log:[NSString stringWithFormat:@"\n%@\n", universalNote]];
     }

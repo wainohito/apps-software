@@ -52,7 +52,7 @@
 /* NBSettings/NBAuthorizationPanel.m:207 */
 "Allow" = "Allow";
 
-/* NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277, SWController.m:464, SWController.m:557, SWController.m:598, SWController.m:2106 */
+/* NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277, SWController.m:464, SWController.m:562, SWController.m:603, SWController.m:2111 */
 "Cancel" = "Cancel";
 
 /* NBSettings/NBAuthorizationPanel.m:231 */
@@ -91,7 +91,7 @@
 /* SWCatalog.m:23 */
 "User" = "User";
 
-/* SWCatalog.m:80, SWController.m:1759 */
+/* SWCatalog.m:80, SWController.m:1764 */
 "Games" = "Games";
 
 /* SWCatalog.m:80 */
@@ -148,7 +148,7 @@
 /* SWController.m:285 */
 "Keep Installing" = "Keep Installing";
 
-/* SWController.m:285, SWController.m:1213 */
+/* SWController.m:285, SWController.m:1218 */
 "Quit" = "Quit";
 
 /* SWController.m:441 */
@@ -167,459 +167,471 @@
 "Replace" = "Replace";
 
 /* SWController.m:484 */
-"Updating %@ for you…" = "Updating %@ for you…";
+"Updating %@ %@…" = "Updating %@ %@…";
 
 /* SWController.m:485 */
-"Installing %@ for you…" = "Installing %@ for you…";
+"Installing %@ %@…" = "Installing %@ %@…";
 
-/* SWController.m:536, SWController.m:573, SWController.m:603, SWController.m:1166, SWController.m:1290, SWController.m:2493, SWController.m:2532 */
+/* SWController.m:488 */
+"for this computer" = "for this computer";
+
+/* SWController.m:490 */
+"for the network" = "for the network";
+
+/* SWController.m:491 */
+"for you" = "for you";
+
+/* SWController.m:541, SWController.m:578, SWController.m:608, SWController.m:1171, SWController.m:1295, SWController.m:2498, SWController.m:2537 */
 "Software" = "Software";
 
-/* SWController.m:537 */
+/* SWController.m:542 */
 "%@ comes with NextBSD and can't be removed." = "%@ comes with NextBSD and can't be removed.";
 
-/* SWController.m:554, SWController.m:595 */
+/* SWController.m:559, SWController.m:600 */
 "Remove %@?" = "Remove %@?";
 
-/* SWController.m:555 */
+/* SWController.m:560 */
 "%@ is removed from %@ for everyone on this computer. Their documents and preferences stay." = "%@ is removed from %@ for everyone on this computer. Their documents and preferences stay.";
 
-/* SWController.m:557 */
+/* SWController.m:562 */
 "Remove" = "Remove";
 
-/* SWController.m:564 */
+/* SWController.m:569 */
 "remove %@" = "remove %@";
 
-/* SWController.m:573 */
+/* SWController.m:578 */
 "%@ couldn't be removed: %@" = "%@ couldn't be removed: %@";
 
-/* SWController.m:580 */
+/* SWController.m:585 */
 "%@ was removed." = "%@ was removed.";
 
-/* SWController.m:596 */
+/* SWController.m:601 */
 "%@ is moved to the Trash. Your documents and its preferences stay." = "%@ is moved to the Trash. Your documents and its preferences stay.";
 
-/* SWController.m:598 */
+/* SWController.m:603 */
 "Move to Trash" = "Move to Trash";
 
-/* SWController.m:603 */
+/* SWController.m:608 */
 "%@ couldn't be removed. %@" = "%@ couldn't be removed. %@";
 
-/* SWController.m:608 */
+/* SWController.m:613 */
 "%@ was moved to the Trash." = "%@ was moved to the Trash.";
 
-/* SWController.m:673 */
+/* SWController.m:678 */
 "Software Preferences" = "Software Preferences";
 
-/* SWController.m:680 */
+/* SWController.m:685 */
 "Install new apps for" = "Install new apps for";
 
-/* SWController.m:696 */
+/* SWController.m:701 */
 "just you" = "just you";
 
-/* SWController.m:697 */
+/* SWController.m:702 */
 "every user of this computer" = "every user of this computer";
 
-/* SWController.m:698 */
+/* SWController.m:703 */
 "every computer that shares it" = "every computer that shares it";
 
-/* SWController.m:703 */
+/* SWController.m:708 */
 "\nNeeds an administrator" = "\nNeeds an administrator";
 
-/* SWController.m:717 */
+/* SWController.m:722 */
 "You can still choose a different place on each app's Install pop-up. This computer and Network ask an administrator to approve each install and removal. Network is offered when this computer is joined to a server." = "You can still choose a different place on each app's Install pop-up. This computer and Network ask an administrator to approve each install and removal. Network is offered when this computer is joined to a server.";
 
-/* SWController.m:782 */
+/* SWController.m:787 */
 "install %@ for %@" = "install %@ for %@";
 
-/* SWController.m:789 */
+/* SWController.m:794 */
 "Not installed: installing for %@ needs an administrator's approval." = "Not installed: installing for %@ needs an administrator's approval.";
 
-/* SWController.m:803 */
+/* SWController.m:808 */
 "Built, but it couldn't be copied into %@: %@" = "Built, but it couldn't be copied into %@: %@";
 
-/* SWController.m:824 */
+/* SWController.m:829 */
 "%@ is installed. %@" = "%@ is installed. %@";
 
-/* SWController.m:851, SWController.m:2369 */
+/* SWController.m:856, SWController.m:2374 */
 "Checking for updates…" = "Checking for updates…";
 
-/* SWController.m:861, SWController.m:2372 */
+/* SWController.m:866, SWController.m:2377 */
 "Your apps are up to date." = "Your apps are up to date.";
 
-/* SWController.m:863 */
+/* SWController.m:868 */
 "An update is available." = "An update is available.";
 
-/* SWController.m:864 */
+/* SWController.m:869 */
 "%lu updates are available." = "%lu updates are available.";
 
-/* SWController.m:926 */
+/* SWController.m:931 */
 "No catalog app yet" = "No catalog app yet";
 
-/* SWController.m:938 */
+/* SWController.m:943 */
 "%@  (updating…)" = "%@  (updating…)";
 
-/* SWController.m:958 */
+/* SWController.m:963 */
 "built %@" = "built %@";
 
-/* SWController.m:1167, SWController.m:1179 */
+/* SWController.m:1172, SWController.m:1184 */
 "Edit" = "Edit";
 
-/* SWController.m:1168, SWController.m:1187, SWController.m:1225 */
+/* SWController.m:1173, SWController.m:1192, SWController.m:1230 */
 "Store" = "Store";
 
-/* SWController.m:1169, SWController.m:1203 */
+/* SWController.m:1174, SWController.m:1208 */
 "Window" = "Window";
 
-/* SWController.m:1172 */
+/* SWController.m:1177 */
 "About Software" = "About Software";
 
-/* SWController.m:1175 */
+/* SWController.m:1180 */
 "Preferences…" = "Preferences…";
 
-/* SWController.m:1180 */
+/* SWController.m:1185 */
 "Cut" = "Cut";
 
-/* SWController.m:1181 */
+/* SWController.m:1186 */
 "Copy" = "Copy";
 
-/* SWController.m:1182 */
+/* SWController.m:1187 */
 "Paste" = "Paste";
 
-/* SWController.m:1183 */
+/* SWController.m:1188 */
 "Select All" = "Select All";
 
-/* SWController.m:1188, SWController.m:1226 */
+/* SWController.m:1193, SWController.m:1231 */
 "Featured" = "Featured";
 
-/* SWController.m:1190, SWController.m:1230, SWController.m:1785 */
+/* SWController.m:1195, SWController.m:1235, SWController.m:1790 */
 "Categories" = "Categories";
 
-/* SWController.m:1192, SWController.m:1247, SWController.m:2257, SWController.m:2386 */
+/* SWController.m:1197, SWController.m:1252, SWController.m:2262, SWController.m:2391 */
 "Installed" = "Installed";
 
-/* SWController.m:1194, SWController.m:1249, SWController.m:2353 */
+/* SWController.m:1199, SWController.m:1254, SWController.m:2358 */
 "Updates" = "Updates";
 
-/* SWController.m:1196, SWController.m:1307 */
+/* SWController.m:1201, SWController.m:1312 */
 "Back" = "Back";
 
-/* SWController.m:1197, SWController.m:1310 */
+/* SWController.m:1202, SWController.m:1315 */
 "Forward" = "Forward";
 
-/* SWController.m:1199 */
+/* SWController.m:1204 */
 "Search" = "Search";
 
-/* SWController.m:1204 */
+/* SWController.m:1209 */
 "Minimize" = "Minimize";
 
-/* SWController.m:1207 */
+/* SWController.m:1212 */
 "Close" = "Close";
 
-/* SWController.m:1212 */
+/* SWController.m:1217 */
 "Hide" = "Hide";
 
-/* SWController.m:1228, SWController.m:1816 */
+/* SWController.m:1233, SWController.m:1821 */
 "All Apps" = "All Apps";
 
-/* SWController.m:1245 */
+/* SWController.m:1250 */
 "This Computer" = "This Computer";
 
-/* SWController.m:1251, SWController.m:2025 */
+/* SWController.m:1256, SWController.m:2030 */
 "Catalog" = "Catalog";
 
-/* SWController.m:1253, SWController.m:2427 */
+/* SWController.m:1258, SWController.m:2432 */
 "Libraries" = "Libraries";
 
-/* SWController.m:1342 */
+/* SWController.m:1347 */
 "Search apps" = "Search apps";
 
-/* SWController.m:1508 */
+/* SWController.m:1513 */
 "%lu categories" = "%lu categories";
 
-/* SWController.m:1514 */
+/* SWController.m:1519 */
 "%lu installed" = "%lu installed";
 
-/* SWController.m:1525 */
+/* SWController.m:1530 */
 "%lu libraries" = "%lu libraries";
 
-/* SWController.m:1531 */
+/* SWController.m:1536 */
 "%lu apps in the catalog" = "%lu apps in the catalog";
 
-/* SWController.m:1593 */
+/* SWController.m:1598 */
 "✓ Installed" = "✓ Installed";
 
-/* SWController.m:1623 */
+/* SWController.m:1628 */
 "%lu apps" = "%lu apps";
 
-/* SWController.m:1714 */
+/* SWController.m:1719 */
 "Featured · %@" = "Featured · %@";
 
-/* SWController.m:1727 */
+/* SWController.m:1732 */
 "See Details" = "See Details";
 
-/* SWController.m:1741 */
+/* SWController.m:1746 */
 "Show %@" = "Show %@";
 
-/* SWController.m:1753 */
+/* SWController.m:1758 */
 "New & Noteworthy" = "New & Noteworthy";
 
-/* SWController.m:1753 */
+/* SWController.m:1758 */
 "See All Apps" = "See All Apps";
 
-/* SWController.m:1759 */
+/* SWController.m:1764 */
 "See All Games" = "See All Games";
 
-/* SWController.m:1765, SWController.m:1790 */
+/* SWController.m:1770, SWController.m:1795 */
 "Browse by Category" = "Browse by Category";
 
-/* SWController.m:1788 */
+/* SWController.m:1793 */
 "Each app's category, from the catalog" = "Each app's category, from the catalog";
 
-/* SWController.m:1812 */
+/* SWController.m:1817 */
 "Results for “%@”" = "Results for “%@”";
 
-/* SWController.m:1830, SWController.m:2286, SWController.m:2383 */
+/* SWController.m:1835, SWController.m:2291, SWController.m:2388 */
 "Name" = "Name";
 
-/* SWController.m:1832 */
+/* SWController.m:1837 */
 "Category" = "Category";
 
-/* SWController.m:1834, SWController.m:2016, SWController.m:2439 */
+/* SWController.m:1839, SWController.m:2021, SWController.m:2444 */
 "Source" = "Source";
 
-/* SWController.m:1935 */
+/* SWController.m:1940 */
 "%@ · %lu apps\nSelect an app to see its details." = "%@ · %lu apps\nSelect an app to see its details.";
 
-/* SWController.m:1940 */
+/* SWController.m:1945 */
 "No apps match “%@”.\nTry a shorter word, or a category like “games”." = "No apps match “%@”.\nTry a shorter word, or a category like “games”.";
 
-/* SWController.m:1999 */
+/* SWController.m:2004 */
 "%@ · Application" = "%@ · Application";
 
-/* SWController.m:2019 */
+/* SWController.m:2024 */
 "Based on" = "Based on";
 
-/* SWController.m:2022 */
+/* SWController.m:2027 */
 "Also at" = "Also at";
 
-/* SWController.m:2028, SWController.m:2033, SWController.m:2289 */
+/* SWController.m:2033, SWController.m:2038, SWController.m:2294 */
 "Version" = "Version";
 
-/* SWController.m:2029 */
+/* SWController.m:2034 */
 "%@ installed; installing builds the latest source" = "%@ installed; installing builds the latest source";
 
-/* SWController.m:2034 */
+/* SWController.m:2039 */
 "Built from the latest source when installed" = "Built from the latest source when installed";
 
-/* SWController.m:2036, SWController.m:2291 */
+/* SWController.m:2041, SWController.m:2296 */
 "Location" = "Location";
 
-/* SWController.m:2051 */
+/* SWController.m:2056 */
 "Requires" = "Requires";
 
-/* SWController.m:2052 */
+/* SWController.m:2057 */
 "%@ (built and installed with it)" = "%@ (built and installed with it)";
 
-/* SWController.m:2056 */
+/* SWController.m:2061 */
 "Builds with" = "Builds with";
 
-/* SWController.m:2057 */
+/* SWController.m:2062 */
 "gmake %@" = "gmake %@";
 
-/* SWController.m:2061 */
+/* SWController.m:2066 */
 "Icon" = "Icon";
 
-/* SWController.m:2062 */
+/* SWController.m:2067 */
 "From the repository: %@" = "From the repository: %@";
 
-/* SWController.m:2101, SWController.m:2203 */
+/* SWController.m:2106, SWController.m:2208 */
 "Show Log" = "Show Log";
 
-/* SWController.m:2117, SWController.m:2304 */
+/* SWController.m:2122, SWController.m:2309 */
 "Open" = "Open";
 
-/* SWController.m:2137, SWController.m:2315 */
+/* SWController.m:2142, SWController.m:2320 */
 "Remove…" = "Remove…";
 
-/* SWController.m:2150 */
+/* SWController.m:2155 */
 "Install" = "Install";
 
-/* SWController.m:2156 */
+/* SWController.m:2161 */
 "Install for:" = "Install for:";
 
-/* SWController.m:2183 */
+/* SWController.m:2188 */
 "For everyone: an administrator approves it." = "For everyone: an administrator approves it.";
 
-/* SWController.m:2260 */
+/* SWController.m:2265 */
 "%lu catalog apps in your, this computer's and the network's Applications folders" = "%lu catalog apps in your, this computer's and the network's Applications folders";
 
-/* SWController.m:2263 */
+/* SWController.m:2268 */
 "%lu catalog apps in your and this computer's Applications folders" = "%lu catalog apps in your and this computer's Applications folders";
 
-/* SWController.m:2272 */
+/* SWController.m:2277 */
 "Nothing from the catalog is installed yet." = "Nothing from the catalog is installed yet.";
 
-/* SWController.m:2279 */
+/* SWController.m:2284 */
 "Browse Featured" = "Browse Featured";
 
-/* SWController.m:2310 */
+/* SWController.m:2315 */
 "Show in Store" = "Show in Store";
 
-/* SWController.m:2345 */
+/* SWController.m:2350 */
 "Checking your apps' sources…" = "Checking your apps' sources…";
 
-/* SWController.m:2347 */
+/* SWController.m:2352 */
 "Not checked yet" = "Not checked yet";
 
-/* SWController.m:2349 */
+/* SWController.m:2354 */
 "Checked at %@" = "Checked at %@";
 
-/* SWController.m:2358 */
+/* SWController.m:2363 */
 "1 app couldn't be checked." = "1 app couldn't be checked.";
 
-/* SWController.m:2359 */
+/* SWController.m:2364 */
 "%lu apps couldn't be checked." = "%lu apps couldn't be checked.";
 
-/* SWController.m:2362 */
+/* SWController.m:2367 */
 "Check Now" = "Check Now";
 
-/* SWController.m:2371 */
+/* SWController.m:2376 */
 "Updates haven't been checked yet." = "Updates haven't been checked yet.";
 
-/* SWController.m:2389 */
+/* SWController.m:2394 */
 "Available" = "Available";
 
-/* SWController.m:2403 */
+/* SWController.m:2408 */
 "Update" = "Update";
 
-/* SWController.m:2409 */
+/* SWController.m:2414 */
 "Update All" = "Update All";
 
-/* SWController.m:2415 */
+/* SWController.m:2420 */
 "Updating builds the app again from its newest source. %@" = "Updating builds the app again from its newest source. %@";
 
-/* SWController.m:2428 */
+/* SWController.m:2433 */
 "Built and installed with the apps that need them, in the same place" = "Built and installed with the apps that need them, in the same place";
 
-/* SWController.m:2434 */
+/* SWController.m:2439 */
 "Library" = "Library";
 
-/* SWController.m:2436 */
+/* SWController.m:2441 */
 "Description" = "Description";
 
-/* SWController.m:2441 */
+/* SWController.m:2446 */
 "Used by" = "Used by";
 
-/* SWController.m:2494 */
+/* SWController.m:2499 */
 "Couldn't find %@'s program in %@." = "Couldn't find %@'s program in %@.";
 
-/* SWController.m:2533 */
+/* SWController.m:2538 */
 "Couldn't open %@: %@" = "Couldn't open %@: %@";
 
-/* SWController.m:2572 */
+/* SWController.m:2577 */
 "Install Log — %@" = "Install Log — %@";
 
-/* SWInstaller.m:184 */
+/* SWInstaller.m:185 */
 "Installed in %@." = "Installed in %@.";
 
-/* SWInstaller.m:220 */
+/* SWInstaller.m:221 */
 "Preparing to build %@…" = "Preparing to build %@…";
 
-/* SWInstaller.m:330 */
+/* SWInstaller.m:331 */
 "Waiting for another install to finish.\n" = "Waiting for another install to finish.\n";
 
-/* SWInstaller.m:331 */
+/* SWInstaller.m:332 */
 "Waiting for another install to finish…" = "Waiting for another install to finish…";
 
-/* SWInstaller.m:345, SWInstaller.m:1203 */
+/* SWInstaller.m:346, SWInstaller.m:1249 */
 "Cancelled." = "Cancelled.";
 
-/* SWInstaller.m:387 */
+/* SWInstaller.m:388 */
 "Intel and AMD" = "Intel and AMD";
 
-/* SWInstaller.m:517 */
+/* SWInstaller.m:518 */
 "Getting what's needed to build for %@ computers (once for each NextBSD update)…" = "Getting what's needed to build for %@ computers (once for each NextBSD update)…";
 
-/* SWInstaller.m:574 */
+/* SWInstaller.m:575 */
 "\nCouldn't get NextBSD's packages for %@ computers to build against.\n" = "\nCouldn't get NextBSD's packages for %@ computers to build against.\n";
 
-/* SWInstaller.m:582 */
+/* SWInstaller.m:583 */
 "Building %@ for %@ computers too…" = "Building %@ for %@ computers too…";
 
-/* SWInstaller.m:600 */
+/* SWInstaller.m:601 */
 " It runs on %@ and %@ computers." = " It runs on %@ and %@ computers.";
 
-/* SWInstaller.m:605 */
+/* SWInstaller.m:606 */
 " It runs on %@ computers only: it couldn't be built for %@ ones (the log says why)." = " It runs on %@ computers only: it couldn't be built for %@ ones (the log says why).";
 
-/* SWInstaller.m:630 */
+/* SWInstaller.m:649 */
 "Building %@, which %@ needs…" = "Building %@, which %@ needs…";
 
-/* SWInstaller.m:643 */
+/* SWInstaller.m:662 */
 "Couldn't download %@, which %@ needs." = "Couldn't download %@, which %@ needs.";
 
-/* SWInstaller.m:661 */
+/* SWInstaller.m:680 */
 "Couldn't build %@, which %@ needs. The log has the details." = "Couldn't build %@, which %@ needs. The log has the details.";
 
-/* SWInstaller.m:675 */
+/* SWInstaller.m:694 */
 "%@'s configure script failed. The log has the details." = "%@'s configure script failed. The log has the details.";
 
-/* SWInstaller.m:680 */
+/* SWInstaller.m:699 */
 "Building %@…" = "Building %@…";
 
-/* SWInstaller.m:686 */
+/* SWInstaller.m:705 */
 "%@ didn't build. The log has the details." = "%@ didn't build. The log has the details.";
 
-/* SWInstaller.m:692, SWInstaller.m:728 */
+/* SWInstaller.m:711, SWInstaller.m:747 */
 "Installing %@…" = "Installing %@…";
 
-/* SWInstaller.m:698 */
+/* SWInstaller.m:717 */
 "%@ built, but didn't install. The log has the details." = "%@ built, but didn't install. The log has the details.";
 
-/* SWInstaller.m:724, SWInstaller.m:824 */
+/* SWInstaller.m:743, SWInstaller.m:851 */
 "%@ built, but installed no %@.app. The log says where it went." = "%@ built, but installed no %@.app. The log says where it went.";
 
-/* SWInstaller.m:736 */
+/* SWInstaller.m:755 */
 "%@ built, but couldn't be put in your Applications folder. The log has the details." = "%@ built, but couldn't be put in your Applications folder. The log has the details.";
 
-/* SWInstaller.m:756 */
+/* SWInstaller.m:775 */
 "Won't install into %@: it isn't a home folder Software may write to." = "Won't install into %@: it isn't a home folder Software may write to.";
 
-/* SWInstaller.m:769 */
+/* SWInstaller.m:788 */
 "Couldn't make a folder to build in." = "Couldn't make a folder to build in.";
 
-/* SWInstaller.m:776 */
+/* SWInstaller.m:795 */
 "Building %@ (%@) in %@\n" = "Building %@ (%@) in %@\n";
 
-/* SWInstaller.m:787 */
+/* SWInstaller.m:806 */
 "Couldn't make a folder to install into." = "Couldn't make a folder to install into.";
 
-/* SWInstaller.m:791 */
+/* SWInstaller.m:810 */
 "Downloading %@…" = "Downloading %@…";
 
-/* SWInstaller.m:797 */
+/* SWInstaller.m:816 */
 "Couldn't download %@ from %@." = "Couldn't download %@ from %@.";
 
-/* SWInstaller.m:832 */
+/* SWInstaller.m:831 */
+" It runs on %@ computers: it's built for this kind only." = " It runs on %@ computers: it's built for this kind only.";
+
+/* SWInstaller.m:859 */
 "Built. Installing it for %@ needs an administrator.%@" = "Built. Installing it for %@ needs an administrator.%@";
 
-/* SWInstaller.m:847 */
+/* SWInstaller.m:874 */
 "%@ installed, but there's no %@.app in ~/Applications. The log says where it went." = "%@ installed, but there's no %@.app in ~/Applications. The log says where it went.";
 
-/* SWInstaller.m:853 */
+/* SWInstaller.m:880 */
 "Installed in %@.%@" = "Installed in %@.%@";
 
-/* SWInstaller.m:999 */
+/* SWInstaller.m:1026 */
 "Couldn't run it: %@\n" = "Couldn't run it: %@\n";
 
-/* SWInstaller.m:1057 */
+/* SWInstaller.m:1084 */
 "(exit status %d)\n" = "(exit status %d)\n";
 
-/* SWInstaller.m:1107 */
+/* SWInstaller.m:1134 */
 "Commit %@\n" = "Commit %@\n";
 
-/* SWInstaller.m:1207 */
+/* SWInstaller.m:1253 */
 "The build folder is kept at %@.\n" = "The build folder is kept at %@.\n";
 
 /* SWUpdates.m:199 */
